@@ -1,4 +1,4 @@
 # matplotlib-practicemastery
 | Level | Problem Statement | Solution | Output Diagram |
 | :---: | :--- | :---: | :---: |
-| **01** | **Weekly Coding & Study Hours Tracker:** Plot Coding Practice (`o`) and Exam Study (`s`) over 7 days with a `4.0 hr` dashed target line, grid, and legend. | [View Code](Matplotlib/level_01_study_tracker.py) | ![Level 1 Output](mpl_01.png) |
+| **1.** | Weekly Coding & Study Hours Tracker | [solution](Matplotlib/Level_01_study_tracker.py) | ![Level 1 Output](https://github.com/user-attachments/assets/279b9c87-3355-4345-a8b9-8f447bc21a53) |
