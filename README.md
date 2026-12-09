@@ -1,8 +1,6 @@
 # Matplotlib and Seaborn Practice Mastery
 
-A progressive 30-level data visualization portfolio covering **Matplotlib (Levels 1–15)** and **Seaborn (Levels 1–15)** with clean Python solutions and rendered output diagrams.
-
-## Matplotlib (Levels 1–15)
+A progressive 30-level data visualization portfolio covering **Matplotlib )** and **Seaborn )** with clean Python solutions and rendered output diagrams.
 
 | Level | Problem Statement | Solution | Output Diagram |
 | :---: | :--- | :---: | :---: |
